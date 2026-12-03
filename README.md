@@ -45,9 +45,10 @@
 - 🧪 نمونه کار برای پورتفولیوی توسعه‌دهنده
 
 ## 📂 ساختار پروژه
-roshandel/
-├── app.html
 
+roshandel/
+
+├── app.html
 └── README.md
 
 
