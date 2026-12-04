@@ -64,4 +64,5 @@ roshandel/
 
 ساخته شده با ❤️ توسط رادین باونه
 
+- 💼 [پروفایل لینکدین](https://www.linkedin.com/in/رادین-باونه-385080448)
 - 🔗 [پروفایل GitHub](https://github.com/radinbw-dev)
